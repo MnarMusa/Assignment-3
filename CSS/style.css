@@ -1,0 +1,934 @@
+*,*::after,*::before{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.navbar {
+    width: 100%;
+  position: fixed; 
+  height: 10%;         
+  top: 0; 
+  left: 0;  
+  right: 0;                
+  background-color: #F5F3FF;  
+    margin: auto;
+  z-index: 1000;            
+}
+
+
+.logo {
+    vertical-align: middle;
+    width: 30%;
+  float: left;              
+  color: #5c3ef3;  
+
+}
+.logo span{
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #111;
+}
+
+
+.logo img {
+    vertical-align: middle;
+    background-color: #8E51FB;
+  width: 30px;
+  height: 30px;
+  float: left;
+  vertical-align: middle;   
+  margin-right: 8px;       
+}
+
+
+.links {
+    vertical-align: middle;
+    width: 50%;
+  float: left; 
+ margin-left: 80px;
+}
+
+
+.links ul {
+  list-style: none;
+}
+
+
+.links ul li {
+  float: left;
+  margin-left: 25px;       
+}
+
+
+.links ul li a {
+  text-decoration: none;
+  transition: 0.5s;
+  color: #111;
+  font-weight: 500;
+ 
+}
+
+
+.links ul li a:hover {
+  color: #5c3ef3;
+  text-decoration: underline;         
+}
+
+.home-img{
+    width: 45%;
+    float: left;
+    border-radius: 20px;
+     padding: 15px;                  
+  border: 2px solid #ddd;
+  margin-top: 12%;
+  
+}
+.home-img img{
+    width: 100%;
+    border-radius: 20px;
+    
+}
+.clear{
+  clear: both;
+}
+.home-content{
+    width: 40%;
+    float: right;
+    margin-top: 12%;
+}
+.home-content .profesional,
+.home-content .In-stock,
+.home-content .free-shipping {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 5px 14px;
+ 
+  background-color:  #5c3ef3;     
+  color: #f3f1ff;                   
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.home-content h1 {
+  font-size: 2.4rem;
+  color: #222;
+  margin: 20px 0 10px;
+  font-weight: 700;
+}
+
+
+.home-content p {
+  color:black;
+  line-height: 1.6;
+  font-size: 1rem;
+  margin: 10px 0;
+}
+.home-content span {
+  display: inline-block;
+  font-size: 2rem;
+  color: #000;
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+
+.home-content .span-2 {
+  display: inline-block;
+  font-size: 1.2rem;
+  text-decoration: line-through;
+  color: black;
+  margin-right: 10px;
+}
+
+
+.home-content .span-3 {
+  display: inline-block;
+  background-color: #ff4b4b;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+
+.home-content p {
+  color: black;
+  font-size: 0.95rem;
+  margin-top: 8px;
+  
+}
+
+.buttons {
+  margin-top: 40px;
+}
+.buttons i img{
+    width: 20px;
+    height: 20px;
+    
+}
+button i, button p {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+
+.buttons button {
+  width: 100%;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 28px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-right: 10px;
+}
+
+
+.buttons .button-1 {
+  background-color: #5c3ef3;
+  
+  margin-bottom: 20px;
+}
+.buttons .button-1 p{
+    color: white;
+}
+
+.buttons .button-1:hover {
+  background-color: #4529d1;
+  transform:scale(1.2) ;
+}
+
+
+.buttons .button-2 {
+  background-color: #f1f1f1;
+  
+  margin-bottom: 20px;
+}
+
+.buttons .button-2:hover {
+  background-color: #e2e2e2;
+  transform:scale(1.2) ;
+  
+}
+
+/* end home */
+
+/*start specifications */
+.specifications{
+  margin-top: 50px;
+   background-color:#F7F5FF;
+}
+
+.specifications .container {
+  width: 80%;
+  margin:  auto;
+  background:#F7F5FF;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 40px 25px;
+  margin-top: 50px;
+}
+.content{
+  text-align: center;
+}
+.content h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.content h2 span {
+  color: #7a3cff;
+}
+
+.content p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+
+ .specification table {
+ overflow: hidden;
+ border-radius:20px;
+ border: 2px solid #ddd;
+ width: 100%;
+ margin:  auto;
+ text-align: center;
+ border-bottom:20px solid #ddd ;
+ margin-block: 10px;
+ 
+
+}
+.specification td, 
+.specification th {
+  border-bottom: 1px solid #ddd; 
+  padding: 12px;
+}
+.p-gray{
+  color: #ddd;
+}
+
+
+
+thead th {
+  padding: 15px 10px;
+  color: #444;
+  
+  font-weight: 600;
+}
+
+
+td {
+  padding: 12px 10px;
+  
+  font-size: 14px;
+  color: #333;
+}
+
+
+td i img {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+td p {
+  display: inline-block;
+  margin: 0;
+}
+.purple-span{
+  color: white;
+  background-color: #7a3cff;
+  border-radius: 10px ;
+  padding-block: 8px;
+}
+
+
+tfoot td {
+
+  padding: 16px 10px;
+}
+
+tfoot td img {
+  width: 15px;
+  height: 15px;
+  vertical-align: middle;
+  margin-right: 2px;
+}
+
+tfoot td p {
+  margin: 6px ;
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+}
+
+
+
+
+.specification span i img {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.specification span p {
+  display: inline-block;
+  margin: 0;
+  
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.end-specification{
+ text-align: center;
+ margin: auto;
+ background-color: #FFFFFF;
+ border-radius:10px;
+ border: 2px solid #ddd;
+width: 25%;
+margin-top: 40px;
+padding: 10px;
+}
+
+
+/*end specifications */
+
+/* start reviews */
+.reviews {
+  background: #fff;
+  padding: 60px 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.reviews .content h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.reviews .content span {
+  color: #6a4eff;
+}
+
+.reviews .content p {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+
+.reviews-wrapper {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.sticky-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  position: relative;
+}
+
+
+.sticked-card {
+  flex: 0 0 25%;
+  border: 1px solid #e2e2e2;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: #fff;
+  padding: 25px;
+  text-align: center;
+  position: sticky;
+  top: 100px; 
+  height: fit-content;
+  align-self: flex-start;
+}
+
+.sticked-card h3 {
+  font-size: 48px;
+  margin: 0;
+  color: #000;
+}
+
+.sticked-card .stars img {
+  width: 18px;
+  margin: 0 2px;
+}
+
+.sticked-card .based {
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.rating-bars {
+  margin-top: 20px;
+  font-size: 13px;
+  text-align: left;
+}
+
+.bar-row {
+  margin-bottom: 6px;
+}
+
+.bar-row .label {
+  display: inline-block;
+  width: 20px;
+  text-align: left;
+  color: #333;
+}
+
+.bar-row .bar {
+  display: inline-block;
+  width: 120px;
+  height: 6px;
+  background: #eee;
+  border-radius: 4px;
+  margin: 0 6px;
+  vertical-align: middle;
+}
+
+.bar-row .fill {
+  display: block;
+  height: 6px;
+  background: #ffca28;
+  border-radius: 4px;
+}
+
+.fill-5 { width: 90%; }
+.fill-4 { width: 70%; }
+.fill-3 { width: 40%; }
+.fill-2 { width: 20%; }
+.fill-1 { width: 10%; }
+
+.bar-row .percent {
+  display: inline-block;
+  width: 30px;
+  text-align: right;
+  color: #555;
+}
+
+.bottom-info {
+  border-top: 1px solid #eee;
+  margin-top: 20px;
+  padding-top: 10px;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.bottom-info strong {
+  display: block;
+  font-size: 16px;
+  color: #000;
+}
+
+
+.cards {
+  
+  position: relative;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  padding: 20px;
+  text-align: left;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+
+.card-header img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.reviewer-info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.reviewer-info strong {
+  font-size: 15px;
+  color: #000;
+}
+
+.reviewer-info .job {
+  font-size: 13px;
+  color: #777;
+  margin: 2px 0;
+}
+
+
+.reviewer-info .stars {
+  margin-top: 6px;
+}
+
+.reviewer-info .stars img {
+  width: 16px;
+  vertical-align: middle;
+}
+
+.reviewer-info .rating {
+  font-size: 13px;
+  color: #777;
+  margin-top: 4px;
+}
+
+
+.review-meta {
+  text-align: right;
+}
+
+.review-meta .verified {
+  background: #f0ebff;
+  color: #6a4eff;
+  padding: 3px 10px;
+  border-radius: 8px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.review-meta .time {
+  display: block;
+  font-size: 12px;
+  color: #999;
+  margin-top: 4px;
+}
+
+
+.paragraph {
+  margin-top: 12px;
+}
+
+.paragraph p {
+  font-style: italic;
+  color: #444;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+.cards button {
+  background: #6a4eff;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 30px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cards button:hover {
+  background: #5a3efc;
+}
+
+
+
+
+/* end reviews */
+/* start related products */
+
+.setup {
+  background: #f6f3ff;
+  padding: 80px 0;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.setup .content h2 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #222;
+}
+
+.setup .content span {
+  color: #6a4eff;
+}
+
+.setup .content p {
+  color: #666;
+  font-size: 15px;
+  margin-top: 8px;
+  margin-bottom: 50px;
+}
+
+
+.accessories {
+  text-align: center; 
+}
+
+
+.accessories .card {
+  float:left ;
+  vertical-align: top;
+  background: #fff;
+  width: 19%;
+  margin: 0 12px 30px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.25s ease;
+  
+}
+
+
+
+.accessories .card img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.accessories .card:hover img {
+  transform: scale(1.08); /* zooms in slightly */
+}
+
+.img-box {
+  position: relative;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.img-box img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #fff;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.tag.accessory { background: #00a6a6; }
+.tag.essential { background: #23c55e; }
+.tag.power { background: #4f73ff; }
+.tag.safety { background: #ff7b2e; }
+
+
+.card h3 {
+  font-size: 16px;
+  color: #222;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+  min-height: 40px;
+  margin-bottom: 16px;
+}
+
+
+.bottom {
+  overflow: hidden;
+}
+
+.bottom .price {
+  float: left;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+}
+
+.bottom button {
+  float: right;
+  background: #6a4eff;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.bottom button:hover {
+  background: #5a3efc;
+}
+
+
+.view-all {
+  background: transparent;
+  color: #6a4eff;
+  border: 2px solid #6a4eff;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.view-all:hover {
+  background: #6a4eff;
+  color: #fff;
+}
+
+
+
+
+/* end related products */
+/* start footer */
+
+
+.footer {
+  background-color: #0b0f19;
+  color: #fff;
+  padding: 60px 0 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer .container {
+  width: 85%;
+  margin: 0 auto;
+}
+
+.footer .content {
+  width: 100%;
+  overflow: hidden;
+}
+
+
+.footer .DJI {
+  width: 25%;
+  float: left;
+  margin-right: 5%;
+}
+
+.footer .DJI .logo {
+  display:block;
+  margin-bottom: 15px;
+}
+
+.footer .DJI .logo .icon img {
+  width: 32px;
+  height: 32px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.footer .DJI .logo span {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  
+  display: block;
+}
+
+.footer .DJI p {
+  color: #b0b3bb;
+  line-height: 1.6;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  display: block;
+  
+}
+
+.footer .DJI a {
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.footer .DJI a img {
+  width: 28px;
+  height: 28px;
+  background: #1a1f2d;
+  padding: 8px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.footer .DJI a img:hover {
+  background-color: #6f3ff5;
+}
+
+.footer .footer-products,
+.footer .support,
+.footer .company {
+  float: left;
+  width: 20%;
+  margin-right: 5%;
+}
+
+.footer .company {
+  margin-right: 0;
+}
+
+.footer h4 {
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: #b0b3bb;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer ul li a:hover {
+  color: #a57dfb;
+}
+
+.footer hr {
+  border: none;
+  border-top: 1px solid #222836;
+  margin: 40px 0 30px;
+  clear: both;
+}
+
+
+.footer .copyright {
+  width: 100%;
+  overflow: hidden;
+}
+
+.footer .paragraph {
+  float: left;
+  width: 70%;
+}
+
+.footer .paragraph p {
+  color: #b0b3bb;
+  font-size: 14px;
+}
+
+.footer .copyright-links {
+  float: right;
+  text-align: right;
+}
+
+.footer .copyright-links img {
+  background-color: white;
+  border-radius: 8px white ;
+  width: 55px;
+  margin-left: 10px;
+  padding: 8px;
+  
+}
+
+
+
+
+
+
+
+
+
+/* end footer */
+
